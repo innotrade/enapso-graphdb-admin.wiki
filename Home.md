@@ -16,7 +16,45 @@ graphDBEndpoint
         console.log(err, 'process error here...');
     });
 ```
+## Querying against the Graph Database
 
+```
+graphDBEndpoint
+    .query(
+        'select *
+where {
+    ?class rdf:type owl:Class
+    filter(regex(str(?class), "http://ont.enapso.com/test#TestClass", "i")) .
+}',
+        { transform: 'toJSON' }
+    )
+    .then((result) => {
+        console.log(
+            'Read the classes name:\n' + JSON.stringify(result, null, 2)
+        );
+    })
+    .catch((err) => {
+        console.log(err);
+    });
+```
+
+## Updating Triples in Graph Database
+
+```
+graphDBEndpoint
+    .update(
+        `insert data {
+	   graph <http://ont.enapso.com/test> {
+             entest:TestClass rdf:type owl:Class}
+           }`
+    )
+    .then((result) => {
+        console.log('inserted a class :\n' + JSON.stringify(result, null, 2));
+    })
+    .catch((err) => {
+        `console.log(err);
+    });
+```
 ## Upload a File to GraphDB
 
 Upload an ontology and import it into Graph Database repository automatically if upload was successful. context (graph) and baseIRI paramters are optional :
