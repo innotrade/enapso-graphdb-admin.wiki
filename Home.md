@@ -1,8 +1,8 @@
 ENAPSO Graph Database Admin client to easily perform administrative and monitoring operations against your RDF stores, your OWL ontologies, or knowledge graphs in nodes.js applications.
 
-## Login to Graph Database
+## Login to graph database
 
-Login to authenticate the user against Graph Database and authorize the user according to his roles:
+Login to authenticate the user against graph database and authorize the user according to his roles:
 
 ```javascript
 graphDBEndpoint
@@ -14,7 +14,7 @@ graphDBEndpoint
         console.log(err, 'process error here...');
     });
 ```
-## Querying against the Graph Database
+## Querying against the graph database
 
 ```
 graphDBEndpoint
@@ -36,7 +36,7 @@ where {
     });
 ```
 
-## Updating Triples in Graph Database
+## Updating Triples in graph database
 
 ```
 graphDBEndpoint
@@ -53,9 +53,9 @@ graphDBEndpoint
         `console.log(err);
     });
 ```
-## Upload a File to Graph Database
+## Upload a File to the graph database
 
-Upload an ontology and import it into Graph Database repository automatically if upload was successful. context (graph) and baseIRI paramters are optional :
+Upload an ontology and import it into the Graph Database repository automatically if the upload was successful. context (graph) and baseIRI parameters are optional :
 
 ```javascript
 graphDBEndpoint
@@ -73,9 +73,9 @@ graphDBEndpoint
     });
 ```
 
-## Upload from Data to Graph Database
+## Upload from Data to graph database
 
-Upload data (rather than a file) and automatically import the data into a Graph Database repository and context (graph) is optional paramters:
+Upload data (rather than a file) and automatically import the data into a Graph Database repository and context (graph) are optional parameters:
 
 ```javascript
 fsPromises
@@ -99,7 +99,7 @@ fsPromises
     });
 ```
 
-## Download a Graph from Graph Database to a Text Variable
+## Download a graph from graph database to a Text Variable
 
 For the available export formats, please refer to the EnapsoGraphDBClient.FORMAT_xxx constants.
 The context (graph) is optional. If you do not pass a context (graph), the entire repository is exported.
@@ -117,7 +117,7 @@ graphDBEndpoint
     });
 ```
 
-## Download a graph from Graph Database directly to a Local File
+## Download a graph from graph database directly to a Local File
 
 For the available export formats, please refer to the EnapsoGraphDBClient.FORMAT_xxx constants.
 The context is optional. If you do not pass a context, the entire repository is exported.
@@ -140,10 +140,10 @@ graphDBEndpoint
     });
 ```
 
-## Perform Garbage Collection in your Graph Database Instance
+## Perform Garbage Collection in your graph database Instance
 
 Perform the garbage collection on the server side to release allocated resources:
-if security is on then for Garbage Collection user role need to be Adminstrator else operation not performed
+if security is on then the Garbage Collection user role needs to be Administrator else operation is not performed
 
 ```javascript
 graphDBEndpoint
@@ -156,7 +156,7 @@ graphDBEndpoint
     });
 ```
 
-## Get Resource of Graph Database Instance
+## Get Resource of graph database Instance
 
 Get resource details of the repository current connected to the endpoint:
 
@@ -171,10 +171,10 @@ graphDBEndpoint
     });
 ```
 
-## Create New User and Assign Role
+## Create New User and Assign a Role
 
-Create a new user and provide user with read/write access to certain repositories in a Graph Database instance:
-if security is on then for Creating new User, user role need to be Adminstrator else operation not performed
+Create a new user and provide the user with reading/write access to certain repositories in a graph database instance:
+if security is on then for Creating a new User, the user role needs to be Administrator else operation is not performed
 
 ```javascript
 graphDBEndpoint
@@ -199,7 +199,7 @@ graphDBEndpoint
 ## Update User Role and Authorities
 
 Update the user's roles (read/write rights) for certain repositories:
-if security is on then for Updating Existing User, user role need to be Adminstrator else operation not performed
+if security is on then for Updating Existing User, the user role needs to be Administrator else operation is not performed
 
 ```javascript
 graphDBEndpoint
@@ -223,7 +223,7 @@ graphDBEndpoint
 
 ## Update User
 
-Update a user roles in Graph Database instance:
+Update user roles in graph database instance:
 
 ```javascript
 graphDBEndpoint
@@ -247,7 +247,7 @@ graphDBEndpoint
 
 ## Assign Role
 
-Assign new roles to the user of Graph Database instance:
+Assign new roles to the user of the graph database instance:
 
 ```javascript
 graphDBEndpoint
@@ -276,7 +276,7 @@ graphDBEndpoint
 
 ## Remove Role
 
-Remove existing roles of user in Graph Database instance:
+Remove existing roles of a user in the graph database instance:
 
 ```javascript
 graphDBEndpoint
@@ -305,9 +305,9 @@ graphDBEndpoint
 
 ## Delete User
 
-**Caution! This deletes the user including all assigend authorities (roles)! This operation cannot be undone!**
-Deletes a user from the Graph Database instance:
-if security is on then for Deleting User, user role need to be Adminstrator else operation not performed
+**Caution! This deletes the user including all assigned authorities (roles)! This operation cannot be undone!**
+Deletes a user from the graph database instance:
+if security is on then for Deleting User, the user role needs to be Administrator else operation is not performed
 
 ```javascript
 graphDBEndpoint
@@ -322,9 +322,9 @@ graphDBEndpoint
     });
 ```
 
-## List all Repositories operated in the Graph Database Instance
+## List all repositories operated in the graph database Instance
 
-Get details of all repositories of the Graph Database repositories operated on the connected host:
+Get details of all repositories of the graph database repositories operated on the connected host:
 
 ```javascript
 graphDBEndpoint
@@ -372,7 +372,7 @@ graphDBEndpoint
 ]
 ```
 
-## Clear entire Repository of your Graph Database Instance
+## Clear the entire Repository of your graph database Instance
 
 **Caution! This removes ALL triples of the given repository! This operation cannot be undone!**
 The entire repository will be emptied, i.e. all data of this repository will be removed. The repository remains active.
@@ -396,9 +396,9 @@ graphDBEndpoint
 }
 ```
 
-## List all Users of a Graph Database Instance
+## List all Users of a graph database Instance
 
-Get all details of all users of a certain Graph Database instance:
+Get all details of all users of a certain graph database instance:
 
 ```javascript
 graphDBEndpoint
@@ -444,9 +444,9 @@ graphDBEndpoint
 ]
 ```
 
-## Get Query from Graph Database
+## Get Query from graph database
 
-Get Query from Graph Database:
+Get Query from graph database:
 
 ```javascript
 graphDBEndpoint
@@ -514,7 +514,7 @@ graphDBEndpoint
 
 ## List all Graph Database Locations
 
-Get details of all location which are assosciated with the connected Graph Database instance:
+Get details of all locations that are assosciated with the connected Graph Database instance:
 
 ```javascript
 graphDBEndpoint
@@ -545,9 +545,9 @@ graphDBEndpoint
 ]
 ```
 
-## List all saved Queries in a Graph Database Instance
+## List all saved Queries in a graph database Instance
 
-Get details of all queries which are saved in a Graph Database instance:
+Get details of all queries which are saved in a graph database instance:
 
 ```javascript
 graphDBEndpoint
@@ -580,10 +580,10 @@ graphDBEndpoint
 }
 ```
 
-## Create new Repository in your Graph Database Instance
+## Create a new Repository in your Graph Database Instance
 
-Create a new repository in your Graph Database instance, isShacl paramter is optional by defult it is false.
-if security is on then for creating repository, user role need to be Repository Manager else operation not performed
+Create a new repository in your Graph Database instance, isShacl parameter is optional by default it is false.
+if security is on then for creating the repository, the user role needs to be Repository Manager else operation is not performed
 
 ```javascript
 graphDBEndpoint
@@ -611,10 +611,10 @@ graphDBEndpoint
 }
 ```
 
-## Delete Repository in a Graph Database Instance
+## Delete Repository in a graph database Instance
 
-Delete a repository in the connected Graph Database instance:
-if security is on then for deleting repository, user role need to be Repository Manager else operation not performed
+Delete a repository in the connected graph database instance:
+if security is on then for deleting the repository, the user role needs to be Repository Manager else operation is not performed
 
 ```javascript
 graphDBEndpoint
@@ -639,10 +639,10 @@ graphDBEndpoint
 }
 ```
 
-## Upload SHACL Shape to a GraphDB Instance
+## Upload SHACL Shape to a graph Database Instance
 
-The following code demonstrate how to upload and manage a shacl shape in a GraphDB instance:
-Here we are using different method of GraphDB first we get read some sparql queries and shacl from files save them in variables after this we drop the existing shacl using dropShaclGraph method of admin, clear our repository, upload ontology to GraphDB insert some valid and invalid data successfully in ontology then read it again clear the repository upload the ontology again and also upload the shacl using uploadFromData method of our pacakge now again insert valid and invalid data now after uploading shacl you can see it show errors when you insert invalid data which violated restriction which applied through shacl so thats the benefit of shacl to not deal with data which didn't follow restriction rules.
+The following code demonstrates how to upload and manage a shacl shape in a graph database instance:
+Here we are using different methods of graph database first we get to read some SPARQL queries and shacl from files and save them in variables after this we drop the existing shacl using the dropShaclGraph method of admin, clear our repository, upload ontology to graph database insert some valid and invalid data successfully in ontology then read it again clear the repository to upload the ontology again and also upload the shacl using upload from data method of our package now again insert valid and invalid data now after uploading shacl you can see it show errors when you insert invalid data which violated restriction which applied through shacl so that's the benefit of shacl to not deal with data which didn't follow restriction rules.
 
 ```javascript
 demoShacl: async function () {
@@ -705,7 +705,7 @@ demoShacl: async function () {
 
 		// now load the shacl on top of the correct ontology
 		enLogger.info("\nUploading SHACL from Data...");
-		// now upload the shacl file, using correct context (graph name) and format!
+		// now upload the shacl file, using the correct context (graph name) and format!
 		resp = await this.graphDBEndpoint.uploadFromData({
 			// data: shaclTtl,
 			data: shaclJsonLd,
@@ -742,9 +742,9 @@ Import SHACL Shapes:
 
 ```
 
-## Drop SHACL Shape in a Graph Database instance
+## Drop SHACL shape in a graph database instance
 
-Drop a shacl Shape from Graph Database to remove all validations:
+Drop a SHACL shape from graph database to remove all validations:
 
 ```javascript
 graphDBEndpoint
