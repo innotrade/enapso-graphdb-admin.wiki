@@ -2,11 +2,11 @@ ENAPSO Graph Database Admin client to easily perform administrative and monitori
 
 ## Login to graph database
 
-Login to authenticate the user against graph database and authorize the user according to his roles:
+Login to authenticate the user against the graph database and authorize the user according to his roles:
 
 ```javascript
 graphDBEndpoint
-    .login(GRAPHDB_USERNAME, GRAPHDB_PASSWORD)
+    .login('admin', 'root')
     .then((result) => {
         console.log(result);
     })
@@ -286,7 +286,7 @@ Assign new roles to the user of the graph database instance:
 ```javascript
 graphDBEndpoint
     .assignRoles({
-        userName: 'ashesh',
+        userName: 'TestUser',
         authorities: [
             {
                 action: 'READ',
