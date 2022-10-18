@@ -107,7 +107,8 @@ The context (graph) is optional. If you do not pass a context (graph), the entir
 ```javascript
 graphDBEndpoint
     .downloadToText({
-        format: EnapsoGraphDBClient.FORMAT_TURTLE.type
+        format: EnapsoGraphDBClient.FORMAT_TURTLE.type,
+        context: 'http://ont.enapso.com/dotnetpro'	
     })
     .then((result) => {
         console.log(result);
@@ -130,7 +131,8 @@ graphDBEndpoint
         filename:
             '../ontologies/' +
             graphDBEndpoint.getRepository() +
-            lFormat.extension
+            lFormat.extension,
+     context: 'http://ont.enapso.com/dotnetpro'  
     })
     .then((result) => {
         console.log(result);
