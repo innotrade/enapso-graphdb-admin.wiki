@@ -156,7 +156,7 @@ graphDBEndpoint
     });
 ```
 
-## Get Resource of graph database Instance
+## Get Resources of graph database Instance
 
 Get resource details of the repository current connected to the endpoint:
 
@@ -164,12 +164,44 @@ Get resource details of the repository current connected to the endpoint:
 graphDBEndpoint
     .getResources()
     .then((result) => {
-        console.log(result);
+        console.log(JSON.stringify(result, null, 2));
     })
     .catch((err) => {
         console.log(err, 'process error here...');
     });
 ```
+
+### Result
+
+```json
+
+{
+  "success": true,
+  "status": 200,
+  "message": "OK",
+  "data": {
+    "heapMemoryUsage": {
+      "max": 2090860544,
+      "committed": 1073741824,
+      "init": 1073741824,
+      "used": 857364480
+    },
+    "nonHeapMemoryUsage": {
+      "max": -1,
+      "committed": 183107584,
+      "init": 7667712,
+      "used": 179122440
+    },
+    "threadCount": 45,
+    "cpuLoad": 7.866284408596376,
+    "classCount": 20638
+  }
+}
+
+```
+
+
+
 
 ## Create New User and Assign a Role
 
